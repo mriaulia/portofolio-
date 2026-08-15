@@ -10,7 +10,7 @@
         01  →  MARIA_AULIA.exe  →  LOADED
 ```
 
-<img src="assets/avatar.jpg" width="220" alt="Maria Aulia pixel avatar" />
+<img src="avatar.jpg" width="220" alt="Maria Aulia pixel avatar" />
 
 # Maria Aulia
 
